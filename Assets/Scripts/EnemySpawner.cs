@@ -20,7 +20,7 @@ public class EnemySpawner : MonoBehaviour
 
     private void Update()
     {
-        if (currentIndex == 3 && currentEnemy == null)
+        if (currentIndex == 4 && currentEnemy == null)
         {
             bool drugsUsed = Player.Instance.DrugsUsed > 0;
             OnEndingReached?.Invoke(drugsUsed);
